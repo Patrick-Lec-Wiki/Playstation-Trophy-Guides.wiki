@@ -316,3 +316,30 @@ Refer to Speed Archdemon
 
 `Drove the length of Angeles Crest Highway (U.S.): 66 miles (106 km).`
 
+> Refer to Driving the Autobahn Together
+
+### <img width="25" height="25" src="https://i0.wp.com/www.griffinsgamingguides.com/wp-content/uploads/2021/04/Bronze-Image-PS.png?fit=40%2C40&ssl=1"> **Driving for 24 Hours** 
+
+`Drove the length of one complete 24 Hours of Le Mans race: 2,209.536 km (1,372.942 miles).`
+
+`Refer to Driving the Autobahn Together`
+
+### <img width="25" height="25" src="https://i0.wp.com/www.griffinsgamingguides.com/wp-content/uploads/2021/04/Bronze-Image-PS.png?fit=40%2C40&ssl=1"> **Driving Route 66** 
+
+`Drove the length of Route 66 (U.S.): 2,451 miles (3,945 km).`
+
+> Refer to Driving the Autobahn Together
+
+### <img width="25" height="25" src="https://i0.wp.com/www.griffinsgamingguides.com/wp-content/uploads/2021/04/Bronze-Image-PS.png?fit=40%2C40&ssl=1"> **Crossing the Atlantic Together** 
+
+`Driving with other players online, you matched the distance covered by the first ever non-stop Transatlantic flight: 5,810 km (3,610 miles).`
+
+> Refer to Driving the Autobahn Together
+
+
+### <img width="25" height="25" src="https://i0.wp.com/www.griffinsgamingguides.com/wp-content/uploads/2021/04/Silver-Image-PS.png?fit=40%2C40&ssl=1"> **Driving the Autobahn Together**
+
+`Driving with other players online, you matched the distance covered by the entire German Autobahn network: 13,191 km (8,197 miles).`
+
+> This might sound like a very long distance but if you’re in a lobby of 10 people and you each person drives 10 miles that’s 100 miles total for the lobby so the more people that are in sport mode lobbies the quicker you will reach the 8197 miles target and unlock this trophy.
+
