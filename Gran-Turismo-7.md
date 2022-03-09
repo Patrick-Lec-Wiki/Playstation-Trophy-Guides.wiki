@@ -343,3 +343,32 @@ Refer to Speed Archdemon
 
 > This might sound like a very long distance but if you’re in a lobby of 10 people and you each person drives 10 miles that’s 100 miles total for the lobby so the more people that are in sport mode lobbies the quicker you will reach the 8197 miles target and unlock this trophy.
 
+### <img width="25" height="25" src="https://i0.wp.com/www.griffinsgamingguides.com/wp-content/uploads/2021/04/Bronze-Image-PS.png?fit=40%2C40&ssl=1"> **Motor Mania** 
+
+`Stored 50 cars in your Garage.`
+
+> Refer to No Car, No Life!
+
+### <img width="25" height="25" src="https://i0.wp.com/www.griffinsgamingguides.com/wp-content/uploads/2021/04/Bronze-Image-PS.png?fit=40%2C40&ssl=1"> **No Car, No Life!** 
+
+`Stored 100 cars in your Garage.`
+
+> The 100 cars can be any cars you have bought or received as a gift, you can ignore this at the start of the game and should you get near the platinum and you don’t have this trophy then start buying any cheap car from the used car dealership until you have 100 cars in total which will earn you the Trophy.
+
+### <img width="25" height="25" src="https://i0.wp.com/www.griffinsgamingguides.com/wp-content/uploads/2021/04/Silver-Image-PS.png?fit=40%2C40&ssl=1"> **Three Legendary Cars**
+
+`Acquired three legendary race cars that were once destined to win 24 hour races.`
+
+> At this early stage of release it has not been determined which Le Mans winning cars are actually deemed legendary status but what we do know is the game features several Le Mans winning cars which are as follows;
+
+> *     Audi R18 TDI (Audi Sport Team Joest) ’11.
+> *     Ford GT40 ‘66.
+> *     Ford Mk IV race car ‘67.
+> *     Jaguar XJR-9 ‘88.
+> *     Mazda 787B ‘91.
+> *     McLaren F1 GTR – BMW (Kokusai Kaihatsu UK Racing) ’95.
+> *     Porsche 919 Hybrid ‘16.
+
+
+
+
