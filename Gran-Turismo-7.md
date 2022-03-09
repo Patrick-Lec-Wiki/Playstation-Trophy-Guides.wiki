@@ -244,5 +244,21 @@ Refer to [Hard Work Pays Off](https://github.com/Patrick-Lec-Wiki/Playstation-Tr
 
 > Enter Scapes and choose the Nürburgring as the location, place the BMW Gr.3 car into the shot and take a picture to earn your Trophy.
 
+### <img width="25" height="25" src="https://i0.wp.com/www.griffinsgamingguides.com/wp-content/uploads/2021/04/Bronze-Image-PS.png?fit=40%2C40&ssl=1"> **Memento from Le Mans**
 
+`Took a Scapes photo of an Audi R18 TDI (Audi Sport Team Joest) on the Circuit de la Sarthe.`
+
+> Enter Scapes and choose Le Mans as the location now place the Audi sport team Joest car into the shot and take the shot to unlock your Trophy.
+
+### <img width="25" height="25" src="https://i0.wp.com/www.griffinsgamingguides.com/wp-content/uploads/2021/04/Bronze-Image-PS.png?fit=40%2C40&ssl=1"> **Heavy Haulage**
+
+`Bought a pickup truck.`
+
+> In the dealership choose the American side of it then choose Ford F-150 SVT Raptor and purchase it to unlock this trophy.
+
+### <img width="25" height="25" src="https://i0.wp.com/www.griffinsgamingguides.com/wp-content/uploads/2021/04/Bronze-Image-PS.png?fit=40%2C40&ssl=1"> **Let's Go Carbon Neutral**
+
+`Bought an electric car.`
+
+> Go to the dealership and choose the American side of it then choose Tesla Model S and purchase it to unlock this Trophy.
 
