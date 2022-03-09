@@ -148,3 +148,14 @@ Refer to Hard Work Pays Off
 
 Refer to Hard Work Pays Off
 
+### <img width="25" height="25" src="https://i0.wp.com/www.griffinsgamingguides.com/wp-content/uploads/2021/04/Gold-Image-PS.png?fit=40%2C40&ssl=1"> **Hard Work Pays Off**
+
+`Earned Gold in all licenses.`
+
+> License tests have long been a integral part of Gran Turismo game and welcome a welcome return to GT7 after an absence in GT Sport.
+
+> Each test has a fixed location and tasks for you to perform in a fixed car, you need to get gold in all tests.
+
+> Starting off with the national B license you need to work your way up to the Super license, this is probably one of the last trophies you will get in GT7 so drive each test and use your good times to learn where you can brake later into a corner or accelerate faster out of a corner.
+
+> With every test at gold rating your Trophy will then unlock.
