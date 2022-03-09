@@ -1,14 +1,18 @@
-# Title of Game
+# 🎮 Gran Turismo 7
 
-## Trophy Guide Roadmap 
+## 🏆 Trophy Guide Roadmap
 
-![](IMG URL)
+<p align="center">
+
+  <img width="1250" height="400" src="https://i0.wp.com/www.griffinsgamingguides.com/wp-content/uploads/2022/03/Gran-Turismo-7-Image.png?fit=600%2C300&ssl=1">
+
+</p> 
 
 * **Estimated trophy difficulty:** 
 * **Approximate amount of time to platinum:**
 * **Offline Trophies:**
-* **Online Trophies:**
-* **Number of missable trophies:**
+* **Online Trophies:** 4 
+* **Number of missable trophies:** None
 * **Glitched trophies:**
 * **Does difficulty affect trophies?:**
 * **Minimum Playthroughs:**
@@ -18,8 +22,42 @@
 * **Free-Roam / Level Select after Story?:**
 * **Release Date:**
 
-## Introduction
+## Trophies
 
-## Step 1:
+<img width="25" height="25" src="https://i0.wp.com/www.griffinsgamingguides.com/wp-content/uploads/2021/04/Platinum-Image-PS.png?fit=40%2C40&ssl=1"> **Gran Turismo Platinum Trophy**
 
-## Step 2:
+`Acquired all Gran Turismo 7 trophies!`
+
+<img width="25" height="25" src="https://i0.wp.com/www.griffinsgamingguides.com/wp-content/uploads/2021/04/Bronze-Image-PS.png?fit=40%2C40&ssl=1"> **Living Your Car Life**
+
+`Started the first menu`
+
+<img width="25" height="25" src="https://i0.wp.com/www.griffinsgamingguides.com/wp-content/uploads/2021/04/Bronze-Image-PS.png?fit=40%2C40&ssl=1"> **Student of Motoring History**
+
+`Completed the first car collecting menu.`
+
+> A new feature to Gran Turismo is the car collection menu, this is found by accessing GT Café mode from the main menu.
+
+> In here you can find different sets of challenges known as the car collection menu, this tasks you with 3 cars to collect and complete that set car collection menu.
+
+> With that done you’re given a reward and more importantly your Trophy will also unlock.
+
+<img width="25" height="25" src="https://i0.wp.com/www.griffinsgamingguides.com/wp-content/uploads/2021/04/Bronze-Image-PS.png?fit=40%2C40&ssl=1"> **Moving on Up**
+
+`Moved up five or more positions in a single lap.`
+
+> This requires at least 5 drivers to be in front of you and can easily be done at the start of career mode as in some of the earlier events the AI will be slow so you will get this naturally.
+
+> You could also when you have a much more powerful car re enter an early career mode event and race against the same slow cars you did at the start.
+
+> This is another Trophy you will unlock through natural progression.
+
+<img width="25" height="25" src="https://i0.wp.com/www.griffinsgamingguides.com/wp-content/uploads/2021/04/Bronze-Image-PS.png?fit=40%2C40&ssl=1"> **Clean Racer**
+
+`Completed a race without leaving the track or any collisions.`
+
+> This can be done at any time and in any race but is probably best done early on in career mode, start any race and drive around the circuit being mindful to not touch the grass and keep away from the AI.`
+
+> Speed is not the objective here so go as slow as is needed and complete each lap of the race having a leisurely drive then once you cross the finish line having not left the track or had any collisions your Trophy will then unlock.
+
+
