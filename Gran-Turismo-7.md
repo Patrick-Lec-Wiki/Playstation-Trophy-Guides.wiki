@@ -282,3 +282,23 @@ Refer to [Hard Work Pays Off](https://github.com/Patrick-Lec-Wiki/Playstation-Tr
 
 `Bought the same car 10 times.`
 
+### <img width="25" height="25" src="https://i0.wp.com/www.griffinsgamingguides.com/wp-content/uploads/2021/04/Bronze-Image-PS.png?fit=40%2C40&ssl=1"> **Join the 200-mph Club**
+
+Reached a speed of 200 mph (322 km/h).
+
+Refer to Speed Archdemon
+
+### <img width="25" height="25" src="https://i0.wp.com/www.griffinsgamingguides.com/wp-content/uploads/2021/04/Bronze-Image-PS.png?fit=40%2C40&ssl=1"> **Speed Demon**
+
+`Reached a speed of 500 km/h (311 mph).`
+
+`Refer to Speed Archdemon`
+
+### <img width="25" height="25" src="https://i0.wp.com/www.griffinsgamingguides.com/wp-content/uploads/2021/04/Silver-Image-PS.png?fit=40%2C40&ssl=1"> **Speed Archdemon**
+
+`Reached a speed of 600km/h (373 mph).`
+
+> This is a speed that very few cars can reach so much so you will need the SRT Tomahawk Vision GT.
+
+> Choose an event around the Special Stage Route X which is the only circuit in the game where you can reach a car’s terminal velocity (maximum speed) which will then, once reached earn you your Trophy.
+
