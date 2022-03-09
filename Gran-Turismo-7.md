@@ -87,3 +87,15 @@
 > In a race menu you have the ability to alter the setup of the car and this includes assists like traction control, stability manager, anti lock brakes and even automatic transmission.
 
 > Turn all these to off or to zero and then enter the race, once you cross the finish line with all these assists turned off your Trophy will then unlock.
+
+### <img width="25" height="25" src="https://i0.wp.com/www.griffinsgamingguides.com/wp-content/uploads/2021/04/Bronze-Image-PS.png?fit=40%2C40&ssl=1"> **New Treads**
+
+`Took a pitstop during a race and changed your tires.`
+
+> Nearly every track in the game has a pit lane and the ability to perform a pit stop so enter the pits and change the tires then once you exit the pits your Trophy will then unlock.
+
+### <img width="25" height="25" src="https://i0.wp.com/www.griffinsgamingguides.com/wp-content/uploads/2021/04/Bronze-Image-PS.png?fit=40%2C40&ssl=1"> **The First Step to Mastery**
+
+`Completed a track (all sectors) in Circuit Experience.`
+
+Refer to **Circut Master**
