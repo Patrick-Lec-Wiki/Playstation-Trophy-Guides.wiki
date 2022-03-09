@@ -302,3 +302,17 @@ Refer to Speed Archdemon
 
 > Choose an event around the Special Stage Route X which is the only circuit in the game where you can reach a car’s terminal velocity (maximum speed) which will then, once reached earn you your Trophy.
 
+### <img width="25" height="25" src="https://i0.wp.com/www.griffinsgamingguides.com/wp-content/uploads/2021/04/Bronze-Image-PS.png?fit=40%2C40&ssl=1"> **Time Attacker**
+
+`Took part in 100 time trials.`
+
+> Choose time trail and then pick any course and car, register 1 lap then quit back to the menus and restart the event until you have completed 100 time trials where your Trophy will then unlock.
+
+### <img width="25" height="25" src="https://i0.wp.com/www.griffinsgamingguides.com/wp-content/uploads/2021/04/Bronze-Image-PS.png?fit=40%2C40&ssl=1"> **Round and Round**
+
+`Drove 500 miles (804.672 km) on oval tracks.`
+
+### <img width="25" height="25" src="https://i0.wp.com/www.griffinsgamingguides.com/wp-content/uploads/2021/04/Bronze-Image-PS.png?fit=40%2C40&ssl=1"> **Driving the Angeles Crest Highway** ✅ 
+
+`Drove the length of Angeles Crest Highway (U.S.): 66 miles (106 km).`
+
