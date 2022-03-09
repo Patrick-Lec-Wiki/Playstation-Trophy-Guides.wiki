@@ -60,4 +60,11 @@
 
 > Speed is not the objective here so go as slow as is needed and complete each lap of the race having a leisurely drive then once you cross the finish line having not left the track or had any collisions your Trophy will then unlock.
 
+### <img width="25" height="25" src="https://i0.wp.com/www.griffinsgamingguides.com/wp-content/uploads/2021/04/Bronze-Image-PS.png?fit=40%2C40&ssl=1"> **By a Whisker**
+
+`Won a race with a lead of 0.5 seconds or less.`
+
+> This can happen during any race like a online sport mode race where 1st and 2nd place finishes will be very close or in any career mode race.
+
+> The best way to get this is to get into the lead of any race then on the last lap let the pack catch back up to you, now get your car in the way of second place and let them run up hitting you and push you over the finish line.
 
