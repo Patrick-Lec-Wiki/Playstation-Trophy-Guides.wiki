@@ -1,8 +1,12 @@
-# Title of Game
+# <TITLE OF GAME>
 
-## Trophy Guide Roadmap 
+## 🏆 Trophy Guide Roadmap 
 
-![](IMG URL)
+<p align="center">
+
+  <img width="1250" height="400" src="<IMAGE URL">
+
+</p>
 
 * **Estimated trophy difficulty:** 
 * **Approximate amount of time to platinum:**
@@ -18,8 +22,13 @@
 * **Free-Roam / Level Select after Story?:**
 * **Release Date:**
 
-## Introduction
+## Trophies
 
-## Step 1:
+### <img width="25" height="25" src="https://i0.wp.com/www.griffinsgamingguides.com/wp-content/uploads/2021/04/Platinum-Image-PS.png?fit=40%2C40&ssl=1"> **Platinum Trophy**
 
-## Step 2:
+### <img width="25" height="25" src="https://i0.wp.com/www.griffinsgamingguides.com/wp-content/uploads/2021/04/Bronze-Image-PS.png?fit=40%2C40&ssl=1"> **Bronze Trophy**
+
+### <img width="25" height="25" src="https://i0.wp.com/www.griffinsgamingguides.com/wp-content/uploads/2021/04/Silver-Image-PS.png?fit=40%2C40&ssl=1"> **Silver Trophy**
+
+### <img width="25" height="25" src="https://i0.wp.com/www.griffinsgamingguides.com/wp-content/uploads/2021/04/Gold-Image-PS.png?fit=40%2C40&ssl=1"> **Gold Trophy**
+
