@@ -68,3 +68,14 @@
 
 > The best way to get this is to get into the lead of any race then on the last lap let the pack catch back up to you, now get your car in the way of second place and let them run up hitting you and push you over the finish line.
 
+### <img width="25" height="25" src="https://i0.wp.com/www.griffinsgamingguides.com/wp-content/uploads/2021/04/Bronze-Image-PS.png?fit=40%2C40&ssl=1"> **By a Country Mile**
+
+`Won with a lead of 10 seconds or more, in a race of at least two laps.`
+
+> Another trophy that can happen naturally but also can be done quite easily.
+
+> As you play through career mode you will unlock cars through winning races or race series or completing a car collection menu.
+
+> These rewards can gift you with a much more powerful car than what you will encounter at the start of your career.
+
+> So enter an early career race like the Sunday cup where you will easily be able to get more than 10 seconds ahead of the competition over a 2 lap race where your Trophy will unlock once you meet the requirements.
