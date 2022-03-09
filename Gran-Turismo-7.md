@@ -99,3 +99,10 @@
 `Completed a track (all sectors) in Circuit Experience.`
 
 Refer to **Circut Master**
+
+### <img width="25" height="25" src="https://i0.wp.com/www.griffinsgamingguides.com/wp-content/uploads/2021/04/Bronze-Image-PS.png?fit=40%2C40&ssl=1"> **Circuit Apprentice**
+
+`Completed five tracks (all sectors) in Circuit Experience.`
+
+Refer to **Circuit Master**
+
