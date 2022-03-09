@@ -262,3 +262,23 @@ Refer to [Hard Work Pays Off](https://github.com/Patrick-Lec-Wiki/Playstation-Tr
 
 > Go to the dealership and choose the American side of it then choose Tesla Model S and purchase it to unlock this Trophy.
 
+### <img width="25" height="25" src="https://i0.wp.com/www.griffinsgamingguides.com/wp-content/uploads/2021/04/Bronze-Image-PS.png?fit=40%2C40&ssl=1"> **Safety First**
+
+`Bought a safety car.`
+
+> Head over to the dealership and choose the Asian side of it then choose the Nissan GT-R safety car and purchase it to unlock your Trophy.
+
+### <img width="25" height="25" src="https://i0.wp.com/www.griffinsgamingguides.com/wp-content/uploads/2021/04/Bronze-Image-PS.png?fit=40%2C40&ssl=1"> **Living with a Legend**
+
+`Bought a car at the Legend Cars dealership.`
+
+> The legend car dealership is reserved for only the most rarest of all cars so choose this dealership and purchase any car to earn your Trophy.
+
+### <img width="25" height="25" src="https://i0.wp.com/www.griffinsgamingguides.com/wp-content/uploads/2021/04/Bronze-Image-PS.png?fit=40%2C40&ssl=1"> **Wheely Good Fun**
+
+`Bought 10 sets of wheels.`
+
+### <img width="25" height="25" src="https://i0.wp.com/www.griffinsgamingguides.com/wp-content/uploads/2021/04/Bronze-Image-PS.png?fit=40%2C40&ssl=1"> **Firm Favorite**
+
+`Bought the same car 10 times.`
+
