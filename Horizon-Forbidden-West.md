@@ -1,12 +1,12 @@
 # Horizon Forbidden West
 
-## 🏆 Trophy Guide Roadmap 
-
 <p align="center">
 
   <img width="1250" height="400" src="https://images2.minutemediacdn.com/image/fetch/w_2000,h_2000,c_fit/https%3A%2F%2Fapptrigger.com%2Ffiles%2F2022%2F02%2Fhorizon-forbidden-west-art.jpg">
 
 </p>
+
+## 🏆 Trophy Guide Roadmap 
 
 * **Estimated trophy difficulty:** 
 * **Approximate amount of time to platinum:**
