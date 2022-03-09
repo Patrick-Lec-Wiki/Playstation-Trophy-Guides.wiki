@@ -117,3 +117,21 @@ Refer to [Circuit Master](https://github.com/Patrick-Lec-Wiki/Playstation-Trophy
 > As each circuit in the game has a different length it also has a different number of sectors to master so aim at completing as many of the shorter ones as you can.
 
 > Once you do have 15 at gold level your Trophy will then unlock.
+
+### <img width="25" height="25" src="https://i0.wp.com/www.griffinsgamingguides.com/wp-content/uploads/2021/04/Bronze-Image-PS.png?fit=40%2C40&ssl=1"> **Done in 60 Seconds**
+
+`Drove a lap of the Tsukuba Circuit in under one minute.`
+
+> Tsukuba circuit has a length of just over 2 miles and consists of 11 corners and the 60 seconds time limit could pose a challenge depending on which car you decide to use.
+
+> So play through career until you get yourself a handful of faster road cars or a racing car and you should beat this time with ease.
+
+### <img width="25" height="25" src="https://i0.wp.com/www.griffinsgamingguides.com/wp-content/uploads/2021/04/Bronze-Image-PS.png?fit=40%2C40&ssl=1"> **Formula First Timer**
+
+`Drove a Formula car.`
+
+> The only Formula car in the game is the Gran Turismo F1500T-A which is based around a 1980’s f1 car, once you have got this car into your collection you can drive an event to earn your Trophy.
+
+### <img width="25" height="25" src="https://i0.wp.com/www.griffinsgamingguides.com/wp-content/uploads/2021/04/Bronze-Image-PS.png?fit=40%2C40&ssl=1"> **Podium Fixture** ✅ 
+
+`Finished on the podium ten times.`
