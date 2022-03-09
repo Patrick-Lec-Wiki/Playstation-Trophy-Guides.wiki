@@ -211,3 +211,13 @@ Refer to [Hard Work Pays Off](https://github.com/Patrick-Lec-Wiki/Playstation-Tr
 > Wide bodies can be added to most road legal cars in the game, choose tuning shop from the main menu then GT Auto before finally selecting the wide body modification.
 
 > With this option purchased your Trophy will unlock.
+
+### <img width="25" height="25" src="https://i0.wp.com/www.griffinsgamingguides.com/wp-content/uploads/2021/04/Bronze-Image-PS.png?fit=40%2C40&ssl=1"> **A Taste of Tuning**
+
+`Bought and equipped tuning parts.`
+
+### <img width="25" height="25" src="https://i0.wp.com/www.griffinsgamingguides.com/wp-content/uploads/2021/04/Bronze-Image-PS.png?fit=40%2C40&ssl=1"> **A Bit of a Boost**
+
+`Purchased a turbo or supercharger 10 times.`
+
+
