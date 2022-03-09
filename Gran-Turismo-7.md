@@ -42,7 +42,7 @@
 
 > With that done you’re given a reward and more importantly your Trophy will also unlock.
 
-### <img width="25" height="25" src="https://i0.wp.com/www.griffinsgamingguides.com/wp-content/uploads/2021/04/Bronze-Image-PS.png?fit=40%2C40&ssl=1"> **Moving on Up**
+### <img width="25" height="25" src="https://i0.wp.com/www.griffinsgamingguides.com/wp-content/uploads/2021/04/Bronze-Image-PS.png?fit=40%2C40&ssl=1"> **Moving on Up** ✅ 
 
 `Moved up five or more positions in a single lap.`
 
@@ -68,7 +68,7 @@
 
 > The best way to get this is to get into the lead of any race then on the last lap let the pack catch back up to you, now get your car in the way of second place and let them run up hitting you and push you over the finish line.
 
-### <img width="25" height="25" src="https://i0.wp.com/www.griffinsgamingguides.com/wp-content/uploads/2021/04/Bronze-Image-PS.png?fit=40%2C40&ssl=1"> **By a Country Mile**
+### <img width="25" height="25" src="https://i0.wp.com/www.griffinsgamingguides.com/wp-content/uploads/2021/04/Bronze-Image-PS.png?fit=40%2C40&ssl=1"> **By a Country Mile** ✅ 
 
 `Won with a lead of 10 seconds or more, in a race of at least two laps.`
 
@@ -79,3 +79,11 @@
 > These rewards can gift you with a much more powerful car than what you will encounter at the start of your career.
 
 > So enter an early career race like the Sunday cup where you will easily be able to get more than 10 seconds ahead of the competition over a 2 lap race where your Trophy will unlock once you meet the requirements.
+
+### <img width="25" height="25" src="https://i0.wp.com/www.griffinsgamingguides.com/wp-content/uploads/2021/04/Bronze-Image-PS.png?fit=40%2C40&ssl=1"> **No Assistance Required** ✅ 
+
+`Completed a race without any assist settings.`
+
+> In a race menu you have the ability to alter the setup of the car and this includes assists like traction control, stability manager, anti lock brakes and even automatic transmission.
+
+> Turn all these to off or to zero and then enter the race, once you cross the finish line with all these assists turned off your Trophy will then unlock.
