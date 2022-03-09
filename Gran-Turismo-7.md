@@ -369,6 +369,11 @@ Refer to Speed Archdemon
 > *     McLaren F1 GTR – BMW (Kokusai Kaihatsu UK Racing) ’95.
 > *     Porsche 919 Hybrid ‘16.
 
+### <img width="25" height="25" src="https://i0.wp.com/www.griffinsgamingguides.com/wp-content/uploads/2021/04/Gold-Image-PS.png?fit=40%2C40&ssl=1"> **Finale**
+
+`Fulfilled requirements for ending.`
+
+> The ending movie has not been determined to it’s exact unlock requirements so this guide will be updated accordingly.
 
 
 
