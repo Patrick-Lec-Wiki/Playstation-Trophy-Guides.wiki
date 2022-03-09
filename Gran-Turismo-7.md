@@ -184,3 +184,18 @@ Refer to [Hard Work Pays Off](https://github.com/Patrick-Lec-Wiki/Playstation-Tr
 `Ran out of fuel in a race which featured fuel consumption.`
 
 > Similar to **Fill Her Up** PS except this time you need to avoid entering the pits. Keep racing until you run out of fuel which once you have done so your Trophy will then unlock.
+
+### <img width="25" height="25" src="https://i0.wp.com/www.griffinsgamingguides.com/wp-content/uploads/2021/04/Bronze-Image-PS.png?fit=40%2C40&ssl=1"> **Looking Good!**
+
+`Bought and equipped aerodynamic parts.`
+
+> Choose the tuning shop from the main menu then choose to add any aerodynamic modifications to your car such as a rear wing for example. 
+> With this part equipped onto the car your Trophy will unlock.
+
+### <img width="25" height="25" src="https://i0.wp.com/www.griffinsgamingguides.com/wp-content/uploads/2021/04/Bronze-Image-PS.png?fit=40%2C40&ssl=1"> **Toughening Up**
+
+`Increased a car’s body rigidity 10 times.`
+
+> After using a car to participate in an event it’s body will naturally weaken, you can counteract this by heading to GT Auto found within the tuning shop and spend coins on restoring the rigidity of the vehicle.
+
+> This needs to be done a total of 10 times to unlock your Trophy
