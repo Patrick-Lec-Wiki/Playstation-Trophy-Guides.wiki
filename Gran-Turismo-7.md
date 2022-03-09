@@ -160,7 +160,7 @@ Refer to [Hard Work Pays Off](https://github.com/Patrick-Lec-Wiki/Playstation-Tr
 
 > With every test at gold rating your Trophy will then unlock.
 
-### <img width="25" height="25" src="https://i0.wp.com/www.griffinsgamingguides.com/wp-content/uploads/2021/04/Bronze-Image-PS.png?fit=40%2C40&ssl=1"> **All-Rounder**
+### <img width="25" height="25" src="https://i0.wp.com/www.griffinsgamingguides.com/wp-content/uploads/2021/04/Bronze-Image-PS.png?fit=40%2C40&ssl=1"> **All-Rounder** ✅ 
 
 `Won races on 10 different tracks.`
 
@@ -219,5 +219,18 @@ Refer to [Hard Work Pays Off](https://github.com/Patrick-Lec-Wiki/Playstation-Tr
 ### <img width="25" height="25" src="https://i0.wp.com/www.griffinsgamingguides.com/wp-content/uploads/2021/04/Bronze-Image-PS.png?fit=40%2C40&ssl=1"> **A Bit of a Boost**
 
 `Purchased a turbo or supercharger 10 times.`
+
+### <img width="25" height="25" src="https://i0.wp.com/www.griffinsgamingguides.com/wp-content/uploads/2021/04/Bronze-Image-PS.png?fit=40%2C40&ssl=1"> **Sport Mode Debut**
+
+`Finished a race in Sport mode.`
+
+### <img width="25" height="25" src="https://i0.wp.com/www.griffinsgamingguides.com/wp-content/uploads/2021/04/Bronze-Image-PS.png?fit=40%2C40&ssl=1"> **In-Depth Mastery**
+
+`Finished 50 races in Sport mode.`
+
+> Sport mode is Gran Turismo’s heart of online action, sport mode races take place regularly throughout the day so choose any race from the sport mode list of available races.
+
+> Do this for a total of 50 times to earn your Trophy.
+
 
 
