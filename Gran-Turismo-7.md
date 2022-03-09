@@ -135,3 +135,16 @@ Refer to [Circuit Master](https://github.com/Patrick-Lec-Wiki/Playstation-Trophy
 ### <img width="25" height="25" src="https://i0.wp.com/www.griffinsgamingguides.com/wp-content/uploads/2021/04/Bronze-Image-PS.png?fit=40%2C40&ssl=1"> **Podium Fixture** ✅ 
 
 `Finished on the podium ten times.`
+
+### <img width="25" height="25" src="https://i0.wp.com/www.griffinsgamingguides.com/wp-content/uploads/2021/04/Bronze-Image-PS.png?fit=40%2C40&ssl=1"> **Rain Royalty**
+
+`Acquired your rain license.`
+
+Refer to Hard Work Pays Off
+
+### <img width="25" height="25" src="https://i0.wp.com/www.griffinsgamingguides.com/wp-content/uploads/2021/04/Bronze-Image-PS.png?fit=40%2C40&ssl=1"> **Fully Licensed**
+
+`Earned all licenses.`
+
+Refer to Hard Work Pays Off
+
