@@ -106,3 +106,14 @@ Refer to **Circut Master**
 
 Refer to **Circuit Master**
 
+### <img width="25" height="25" src="https://i0.wp.com/www.griffinsgamingguides.com/wp-content/uploads/2021/04/Silver-Image-PS.png?fit=40%2C40&ssl=1"> **Circuit Master**
+
+`Completed 15 tracks (all sectors) in Circuit Experience.`
+
+> In circuit experiences you will have to complete individual sectors of a race circuit in the game before finally completing a 1 lap time trial, getting all these to good rating is deemed mastering a circuit.
+
+> This teaches you all the ins and outs like racing lines and clipping the ideal apex point to maximize your speed and braking points for each of the circuits.
+
+> As each circuit in the game has a different length it also has a different number of sectors to master so aim at completing as many of the shorter ones as you can.
+
+> Once you do have 15 at gold level your Trophy will then unlock.
