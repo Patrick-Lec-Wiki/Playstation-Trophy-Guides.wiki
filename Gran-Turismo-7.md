@@ -199,3 +199,15 @@ Refer to [Hard Work Pays Off](https://github.com/Patrick-Lec-Wiki/Playstation-Tr
 > After using a car to participate in an event it’s body will naturally weaken, you can counteract this by heading to GT Auto found within the tuning shop and spend coins on restoring the rigidity of the vehicle.
 
 > This needs to be done a total of 10 times to unlock your Trophy
+
+### <img width="25" height="25" src="https://i0.wp.com/www.griffinsgamingguides.com/wp-content/uploads/2021/04/Bronze-Image-PS.png?fit=40%2C40&ssl=1"> **Squeaky Clean**
+
+`Washed a car 10 times.`
+
+### <img width="25" height="25" src="https://i0.wp.com/www.griffinsgamingguides.com/wp-content/uploads/2021/04/Bronze-Image-PS.png?fit=40%2C40&ssl=1"> **Warning: Wide Load!**
+
+`Fit a wide body.`
+
+> Wide bodies can be added to most road legal cars in the game, choose tuning shop from the main menu then GT Auto before finally selecting the wide body modification.
+
+> With this option purchased your Trophy will unlock.
