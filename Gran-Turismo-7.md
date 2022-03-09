@@ -28,11 +28,11 @@
 
 `Acquired all Gran Turismo 7 trophies!`
 
-<img width="25" height="25" src="https://i0.wp.com/www.griffinsgamingguides.com/wp-content/uploads/2021/04/Bronze-Image-PS.png?fit=40%2C40&ssl=1"> **Living Your Car Life**
+<img width="25" height="25" src="https://i0.wp.com/www.griffinsgamingguides.com/wp-content/uploads/2021/04/Bronze-Image-PS.png?fit=40%2C40&ssl=1"> **Living Your Car Life** ✅
 
 `Started the first menu`
 
-<img width="25" height="25" src="https://i0.wp.com/www.griffinsgamingguides.com/wp-content/uploads/2021/04/Bronze-Image-PS.png?fit=40%2C40&ssl=1"> **Student of Motoring History**
+<img width="25" height="25" src="https://i0.wp.com/www.griffinsgamingguides.com/wp-content/uploads/2021/04/Bronze-Image-PS.png?fit=40%2C40&ssl=1"> **Student of Motoring History** ✅ 
 
 `Completed the first car collecting menu.`
 
@@ -52,7 +52,7 @@
 
 > This is another Trophy you will unlock through natural progression.
 
-<img width="25" height="25" src="https://i0.wp.com/www.griffinsgamingguides.com/wp-content/uploads/2021/04/Bronze-Image-PS.png?fit=40%2C40&ssl=1"> **Clean Racer**
+<img width="25" height="25" src="https://i0.wp.com/www.griffinsgamingguides.com/wp-content/uploads/2021/04/Bronze-Image-PS.png?fit=40%2C40&ssl=1"> **Clean Racer** ✅
 
 `Completed a race without leaving the track or any collisions.`
 
