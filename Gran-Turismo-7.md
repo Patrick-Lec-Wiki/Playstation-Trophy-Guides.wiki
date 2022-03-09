@@ -171,3 +171,16 @@ Refer to [Hard Work Pays Off](https://github.com/Patrick-Lec-Wiki/Playstation-Tr
 `Won 10 races on dirt tracks.`
 
 > Set up custom races around any of the dirt tracks and after winning 10 of them your Trophy will unlock.
+
+### <img width="25" height="25" src="https://i0.wp.com/www.griffinsgamingguides.com/wp-content/uploads/2021/04/Bronze-Image-PS.png?fit=40%2C40&ssl=1"> **Fill Her Up**
+
+`Took a pitstop during a race which featured fuel consumption, and filled your tank.`
+
+`Not all races have fuel consumption so check at the start of the event and if it does feature fuel consumption you can enter the pits whenever you wish, your tank will be filled up and your Trophy will unlock after exiting the pits.`
+
+
+### <img width="25" height="25" src="https://i0.wp.com/www.griffinsgamingguides.com/wp-content/uploads/2021/04/Bronze-Image-PS.png?fit=40%2C40&ssl=1"> **Running on Empty**
+
+`Ran out of fuel in a race which featured fuel consumption.`
+
+Similar to **Fill Her Up** PS except this time you need to avoid entering the pits. Keep racing until you run out of fuel which once you have done so your Trophy will then unlock.
