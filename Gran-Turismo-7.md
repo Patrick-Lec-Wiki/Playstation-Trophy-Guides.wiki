@@ -159,3 +159,15 @@ Refer to [Hard Work Pays Off](https://github.com/Patrick-Lec-Wiki/Playstation-Tr
 > Starting off with the national B license you need to work your way up to the Super license, this is probably one of the last trophies you will get in GT7 so drive each test and use your good times to learn where you can brake later into a corner or accelerate faster out of a corner.
 
 > With every test at gold rating your Trophy will then unlock.
+
+### <img width="25" height="25" src="https://i0.wp.com/www.griffinsgamingguides.com/wp-content/uploads/2021/04/Bronze-Image-PS.png?fit=40%2C40&ssl=1"> **All-Rounder**
+
+`Won races on 10 different tracks.`
+
+> Play through career mode and this should happen naturally but you can set up custom races around different circuits and once you have 10 wins at 10 different circuits your Trophy will unlock.
+
+### <img width="25" height="25" src="https://i0.wp.com/www.griffinsgamingguides.com/wp-content/uploads/2021/04/Bronze-Image-PS.png?fit=40%2C40&ssl=1"> **Digging the Dirt**
+
+`Won 10 races on dirt tracks.`
+
+> Set up custom races around any of the dirt tracks and after winning 10 of them your Trophy will unlock.
