@@ -232,5 +232,17 @@ Refer to [Hard Work Pays Off](https://github.com/Patrick-Lec-Wiki/Playstation-Tr
 
 > Do this for a total of 50 times to earn your Trophy.
 
+### <img width="25" height="25" src="https://i0.wp.com/www.griffinsgamingguides.com/wp-content/uploads/2021/04/Bronze-Image-PS.png?fit=40%2C40&ssl=1"> **Snap-Happy**
+
+`Took 100 photos in Scapes or Race Photos.`
+
+> Choose Scapes from the main menu and choose any location and any car into the location, now take a picture and keep pressing the capture button until you have taken 100 where your Trophy will then unlock.
+
+### <img width="25" height="25" src="https://i0.wp.com/www.griffinsgamingguides.com/wp-content/uploads/2021/04/Bronze-Image-PS.png?fit=40%2C40&ssl=1"> **Memento from the Nürburgring**
+
+`Took a Scapes photo of a BMW Gr.3 car on the Nürburgring.`
+
+> Enter Scapes and choose the Nürburgring as the location, place the BMW Gr.3 car into the shot and take a picture to earn your Trophy.
+
 
 
