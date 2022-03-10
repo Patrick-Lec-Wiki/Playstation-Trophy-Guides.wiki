@@ -1,6 +1,6 @@
 # 🎮 Gran Turismo 7
 
-## Trophy Guide Roadmap
+## 📖 Trophy Guide Roadmap
 
 <p align="center">
 
